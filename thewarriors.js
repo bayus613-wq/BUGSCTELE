@@ -853,7 +853,7 @@ Bug Sudah Terkirim! Silahkan Dicek!
   }
 
   for (let i = 0; i < 10; i++) {
-  await 
+    await sleep(1000)
   }
 
   await ctx.telegram.editMessageMedia(
